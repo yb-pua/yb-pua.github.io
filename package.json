@@ -1,0 +1,14 @@
+{
+  "name": "yb-pua-github-io",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "dev": "node scripts/dev.mjs",
+    "check": "npm run build && node scripts/check-public.mjs"
+  },
+  "dependencies": {
+    "marked": "17.0.5"
+  }
+}

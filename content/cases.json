@@ -1,0 +1,62 @@
+[
+  {
+    "slug": "multi-surface-security-assessment",
+    "title": "某单位多业务安全评估",
+    "category": "授权安全评估",
+    "role": "安全测试工程师",
+    "summary": "覆盖 Web、移动应用、API、云存储与 AI 业务场景的综合安全评估。",
+    "signal": "19 项风险完成确认",
+    "tags": ["Web", "APP", "API", "AI 安全"],
+    "featured": true
+  },
+  {
+    "slug": "large-scale-defense",
+    "title": "某单位实网攻防保障",
+    "category": "蓝队防守",
+    "role": "安全工程师",
+    "summary": "面向大规模服务器环境开展主机排查、事件响应和自动化提效。",
+    "signal": "3000+ 服务器排查",
+    "tags": ["应急响应", "主机排查", "自动化"],
+    "featured": true
+  },
+  {
+    "slug": "group-security-operations",
+    "title": "某单位集团级安全运营",
+    "category": "安全运营",
+    "role": "安全监测与应急分析",
+    "summary": "在多单位协同环境中开展海量告警过滤、攻击溯源和安全事件闭环。",
+    "signal": "千万级告警分析",
+    "tags": ["SOC", "威胁研判", "攻击溯源"],
+    "featured": true
+  },
+  {
+    "slug": "incident-analysis",
+    "title": "某单位重保与应急分析",
+    "category": "应急响应",
+    "role": "应急分析工程师",
+    "summary": "围绕恶意程序、攻击链与批量告警开展证据整理、影响判断和联动处置。",
+    "signal": "GB 级日志辅助分析",
+    "tags": ["重保", "日志分析", "事件复盘"],
+    "featured": false
+  },
+  {
+    "slug": "blue-team-lead",
+    "title": "某单位网络安全保障",
+    "category": "现场统筹",
+    "role": "蓝队技术负责人",
+    "summary": "统筹评估、资产收敛、策略布防、值守、事件处置与总结交付。",
+    "signal": "全流程闭环保障",
+    "tags": ["技术统筹", "安全布防", "应急处置"],
+    "featured": false
+  },
+  {
+    "slug": "mobile-security",
+    "title": "某单位移动应用安全评估",
+    "category": "移动安全",
+    "role": "安全测试工程师",
+    "summary": "覆盖 Android、iOS 与 HarmonyOS 的静态分析、动态验证和整改复测。",
+    "signal": "三端应用测试",
+    "tags": ["Android", "iOS", "HarmonyOS"],
+    "featured": false
+  }
+]
