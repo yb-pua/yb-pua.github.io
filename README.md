@@ -31,7 +31,13 @@ npm install
 npm run dev
 ```
 
-提交到 `main` 后，GitHub Actions 会运行检查并发布 `dist/`。
+更新 Markdown 后运行：
+
+```bash
+npm run release
+```
+
+该命令会完成构建与隐私检查，并把生成页面同步到仓库根目录。提交到 `main` 后，GitHub Pages 会直接发布静态文件；GitHub Actions 同时执行独立校验。
 
 ## 联系
 

@@ -6,7 +6,8 @@
   "scripts": {
     "build": "node scripts/build.mjs",
     "dev": "node scripts/dev.mjs",
-    "check": "npm run build && node scripts/check-public.mjs"
+    "check": "npm run build && node scripts/check-public.mjs",
+    "release": "npm run check && node scripts/sync-pages.mjs"
   },
   "dependencies": {
     "marked": "17.0.5"
