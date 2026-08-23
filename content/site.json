@@ -5,6 +5,9 @@
   "tagline": "把复杂安全事件转化为可执行的安全闭环",
   "description": "聚焦安全运营、应急响应、授权安全评估、AI 安全与身份认证研究。",
   "email": "ybsec@stu.xupt.edu.cn",
+  "github": "https://github.com/yb-pua",
   "location": "西安",
-  "status": "网络信息安全硕士研究生"
+  "status": "网络信息安全硕士研究生",
+  "availability": "正在求职",
+  "targetRoles": "安全运营 / 应急响应 / AI 安全"
 }

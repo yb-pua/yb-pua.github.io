@@ -84,7 +84,7 @@ function shell({ title, description, body, active = "/", route = "/", pageType =
   <footer class="site-footer">
     <div class="footer-shell">
       <div><strong>${escapeHtml(site.name)}</strong><span>${escapeHtml(site.role)}</span></div>
-      <div class="footer-links"><a href="/resume/">公开履历</a><a href="mailto:${site.email}">${site.email}</a></div>
+      <div class="footer-links"><a href="/resume/">公开履历</a><a href="${site.github}" target="_blank" rel="noopener noreferrer">GitHub</a><a href="mailto:${site.email}">${site.email}</a></div>
       <span>© ${currentYear} · 合法授权 · 内容脱敏</span>
     </div>
   </footer>
@@ -140,10 +140,11 @@ const proofItems = [
 const homeBody = `
 <section class="hero">
   <div class="hero-copy" data-reveal>
+    <p class="availability"><span aria-hidden="true"></span>${escapeHtml(site.availability)} · ${escapeHtml(site.targetRoles)}</p>
     <p class="eyebrow">Security · Response · Identity</p>
     <h1>把复杂安全事件<span>转化为可执行闭环</span></h1>
-    <p class="hero-lead">${escapeHtml(site.status)}，${escapeHtml(site.description)}</p>
-    <div class="hero-actions"><a class="button primary" href="/cases/">查看脱敏实践</a><a class="button" href="/resume/">阅读公开履历</a></div>
+    <p class="hero-lead">正在寻找安全运营、应急响应及 AI 安全方向的机会。${escapeHtml(site.status)}，${escapeHtml(site.description)}</p>
+    <div class="hero-actions"><a class="button primary" href="/cases/">查看脱敏实践</a><a class="button" href="/resume/">阅读公开履历</a><a class="button" href="${site.github}" target="_blank" rel="noopener noreferrer">GitHub 主页 ↗</a></div>
   </div>
   <aside class="identity-card" aria-label="个人身份卡片" data-reveal>
     <div class="monogram" aria-hidden="true">YB</div>
@@ -184,7 +185,7 @@ if (await stat(path.join(root, "public")).then(() => true).catch(() => false)) {
 
 await writeRoute("/", shell({
   title: `${site.name}｜${site.role}`,
-  description: `${site.name}的个人专业主页：${site.description}`,
+  description: `${site.name}正在求职：${site.targetRoles}。${site.description}`,
   body: homeBody,
   route: "/",
 }));
